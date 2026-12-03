@@ -207,3 +207,7 @@ snapshot_date,provider,reason,count
 2026-12-02,azure,price_type_devtestconsumption,624
 2026-12-02,azure,price_type_reservation,466
 2026-12-02,azure,windows_license_included,634
+2026-12-03,azure,low_priority_batch,184
+2026-12-03,azure,price_type_devtestconsumption,624
+2026-12-03,azure,price_type_reservation,466
+2026-12-03,azure,windows_license_included,634
