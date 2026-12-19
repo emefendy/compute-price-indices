@@ -1,6 +1,6 @@
 # GPU price report
 
-Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes today.
+Latest snapshot: **2026-12-19** · 68 snapshot(s) since 2026-10-10 · 452 quotes today.
 
 ## On-demand price per GPU-hour
 
@@ -101,6 +101,7 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | 2026-12-16 | 6 | 6 | 4.16 | 100.0 | 100.0 |
 | 2026-12-17 | 6 | 6 | 4.16 | 100.0 | 100.0 |
 | 2026-12-18 | 6 | 6 | 4.16 | 100.0 | 100.0 |
+| 2026-12-19 | 6 | 6 | 4.16 | 100.0 | 100.0 |
 
 **A100-80GB**
 
@@ -173,6 +174,7 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | 2026-12-16 | 110 | 110 | 4.78 | 100.0 | 100.0 |
 | 2026-12-17 | 110 | 110 | 4.78 | 100.0 | 100.0 |
 | 2026-12-18 | 110 | 110 | 4.78 | 100.0 | 100.0 |
+| 2026-12-19 | 110 | 110 | 4.78 | 100.0 | 100.0 |
 
 **H100 NVL-94GB**
 
@@ -245,6 +247,7 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | 2026-12-16 | 60 | 60 | 8.9 | 102.33 | 98.1 |
 | 2026-12-17 | 60 | 60 | 8.9 | 102.33 | 98.1 |
 | 2026-12-18 | 60 | 60 | 8.9 | 102.33 | 98.1 |
+| 2026-12-19 | 60 | 60 | 8.9 | 102.33 | 98.1 |
 
 **H100-80GB**
 
@@ -317,6 +320,7 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | 2026-12-16 | 24 | 24 | 15.98 | 100.0 | 100.0 |
 | 2026-12-17 | 24 | 24 | 15.98 | 100.0 | 100.0 |
 | 2026-12-18 | 24 | 24 | 15.98 | 100.0 | 100.0 |
+| 2026-12-19 | 24 | 24 | 15.98 | 100.0 | 100.0 |
 
 **H200-141GB**
 
@@ -389,15 +393,16 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | 2026-12-16 | 31 | 31 | 13.25 | 100.0 | 100.0 |
 | 2026-12-17 | 31 | 31 | 13.25 | 100.0 | 100.0 |
 | 2026-12-18 | 31 | 31 | 13.25 | 100.0 | 100.0 |
+| 2026-12-19 | 31 | 31 | 13.25 | 100.0 | 100.0 |
 
 ## Data quality
 
 | severity | check | count |
 |---|---|---|
 | error | conflicting_duplicate | 38 |
-| error | spot_at_or_above_on_demand | 2077 |
+| error | spot_at_or_above_on_demand | 2108 |
 | warning | large_price_change | 4 |
-| warning | price_outlier | 977 |
+| warning | price_outlier | 993 |
 
 <details><summary>All issues</summary>
 
@@ -2518,10 +2523,41 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | spot_at_or_above_on_demand | error | 2026-12-18 | azure | westus | Standard_ND96isr_H200_v5 | spot | spot $110.24 vs on-demand $110.24 |
 | spot_at_or_above_on_demand | error | 2026-12-18 | azure | westus2 | Standard_ND96isr_H200_v5 | spot | spot $84.8 vs on-demand $84.8 |
 | spot_at_or_above_on_demand | error | 2026-12-18 | azure | westus3 | Standard_ND96isr_H200_v5 | spot | spot $84.8 vs on-demand $84.8 |
-| large_price_change | warning | 2026-12-02 | azure | eastus3 | Standard_NC40ads_H100_v5 | spot | 99.7% since 2026-12-01 ($0.699 -> $1.396) |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | australiaeast | Standard_ND96isr_H200_v5 | spot | spot $122.96 vs on-demand $122.96 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | australiasoutheast | Standard_ND96isr_H200_v5 | spot | spot $110.24 vs on-demand $110.24 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | brazilsouth | Standard_ND96isr_H200_v5 | spot | spot $169.6 vs on-demand $169.6 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | centralus | Standard_ND96isr_H200_v5 | spot | spot $95.824 vs on-demand $95.824 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | eastus2 | Standard_ND96isr_H200_v5 | spot | spot $84.8 vs on-demand $84.8 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | francecentral | Standard_ND96isr_H200_v5 | spot | spot $106.0 vs on-demand $106.0 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | germanywestcentral | Standard_ND96isr_H200_v5 | spot | spot $110.24 vs on-demand $110.24 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | indonesiacentral | Standard_ND96isr_H200_v5 | spot | spot $99.216 vs on-demand $99.216 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | italynorth | Standard_ND96isr_H200_v5 | spot | spot $110.24 vs on-demand $110.24 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | japaneast | Standard_ND96isr_H200_v5 | spot | spot $106.0 vs on-demand $106.0 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | japanwest | Standard_ND96isr_H200_v5 | spot | spot $131.44 vs on-demand $131.44 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | koreasouth | Standard_ND96isr_H200_v5 | spot | spot $106.0 vs on-demand $106.0 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | malaysiawest | Standard_ND96isr_H200_v5 | spot | spot $99.216 vs on-demand $99.216 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | mexicocentral | Standard_ND96isr_H200_v5 | spot | spot $93.28 vs on-demand $93.28 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | northcentralus | Standard_ND96isr_H200_v5 | spot | spot $101.76 vs on-demand $101.76 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | northeurope | Standard_ND96isr_H200_v5 | spot | spot $101.76 vs on-demand $101.76 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | norwayeast | Standard_ND96isr_H200_v5 | spot | spot $121.264 vs on-demand $121.264 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | polandcentral | Standard_ND96isr_H200_v5 | spot | spot $130.592 vs on-demand $130.592 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | southafricanorth | Standard_ND96isr_H200_v5 | spot | spot $123.808 vs on-demand $123.808 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | southcentralus2 | Standard_ND96isr_H200_v5 | spot | spot $93.28 vs on-demand $93.28 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | southeastasia | Standard_ND96isr_H200_v5 | spot | spot $110.24 vs on-demand $110.24 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | spaincentral | Standard_ND96isr_H200_v5 | spot | spot $110.24 vs on-demand $110.24 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | swedencentral | Standard_ND96isr_H200_v5 | spot | spot $110.272 vs on-demand $110.272 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | uaenorth | Standard_ND96isr_H200_v5 | spot | spot $121.264 vs on-demand $121.264 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | uksouth | Standard_ND96isr_H200_v5 | spot | spot $106.0 vs on-demand $106.0 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | ukwest | Standard_ND96isr_H200_v5 | spot | spot $111.088 vs on-demand $111.088 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | usgovarizona | Standard_ND96isr_H200_v5 | spot | spot $106.0 vs on-demand $106.0 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | usgovvirginia | Standard_ND96isr_H200_v5 | spot | spot $106.0 vs on-demand $106.0 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | westus | Standard_ND96isr_H200_v5 | spot | spot $110.24 vs on-demand $110.24 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | westus2 | Standard_ND96isr_H200_v5 | spot | spot $84.8 vs on-demand $84.8 |
+| spot_at_or_above_on_demand | error | 2026-12-19 | azure | westus3 | Standard_ND96isr_H200_v5 | spot | spot $84.8 vs on-demand $84.8 |
 | large_price_change | warning | 2026-12-02 | azure | eastus3 | Standard_NC40ads_H100_v5 | on_demand | 99.7% since 2026-12-01 ($3.495 -> $6.98) |
-| large_price_change | warning | 2026-12-02 | azure | eastus3 | Standard_NC80adis_H100_v5 | spot | 99.9% since 2026-12-01 ($1.397 -> $2.792) |
+| large_price_change | warning | 2026-12-02 | azure | eastus3 | Standard_NC40ads_H100_v5 | spot | 99.7% since 2026-12-01 ($0.699 -> $1.396) |
 | large_price_change | warning | 2026-12-02 | azure | eastus3 | Standard_NC80adis_H100_v5 | on_demand | 99.9% since 2026-12-01 ($6.985 -> $13.96) |
+| large_price_change | warning | 2026-12-02 | azure | eastus3 | Standard_NC80adis_H100_v5 | spot | 99.9% since 2026-12-01 ($1.397 -> $2.792) |
 | price_outlier | warning | 2026-10-10 | azure | australiaeast | Standard_ND96amsr_A100_v4 | spot | $1.53/GPU-hr vs A100-80GB median $0.88 (modified z=3.6) |
 | price_outlier | warning | 2026-10-10 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-10-10 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.88 (modified z=5.8) |
@@ -2567,8 +2603,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-10-11 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-11 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-12 | azure | australiaeast | Standard_ND96amsr_A100_v4 | spot | $1.53/GPU-hr vs A100-80GB median $0.88 (modified z=3.6) |
-| price_outlier | warning | 2026-10-12 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.88 (modified z=5.8) |
 | price_outlier | warning | 2026-10-12 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-10-12 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.88 (modified z=5.8) |
 | price_outlier | warning | 2026-10-12 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-12 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-12 | azure | germanynorth | Standard_ND96amsr_A100_v4 | spot | $1.78/GPU-hr vs A100-80GB median $0.88 (modified z=4.6) |
@@ -2611,8 +2647,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-10-13 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-13 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-14 | azure | australiaeast | Standard_ND96amsr_A100_v4 | spot | $1.53/GPU-hr vs A100-80GB median $0.88 (modified z=3.6) |
-| price_outlier | warning | 2026-10-14 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-10-14 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.88 (modified z=5.8) |
+| price_outlier | warning | 2026-10-14 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-10-14 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-14 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-14 | azure | germanynorth | Standard_ND96amsr_A100_v4 | spot | $1.78/GPU-hr vs A100-80GB median $0.88 (modified z=4.6) |
@@ -2721,8 +2757,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-10-18 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-18 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-19 | azure | australiaeast | Standard_ND96amsr_A100_v4 | spot | $1.53/GPU-hr vs A100-80GB median $0.88 (modified z=3.6) |
-| price_outlier | warning | 2026-10-19 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-10-19 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.88 (modified z=5.8) |
+| price_outlier | warning | 2026-10-19 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-10-19 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-19 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-19 | azure | germanynorth | Standard_ND96amsr_A100_v4 | spot | $1.78/GPU-hr vs A100-80GB median $0.88 (modified z=4.6) |
@@ -2743,8 +2779,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-10-19 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-19 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-20 | azure | australiaeast | Standard_ND96amsr_A100_v4 | spot | $1.53/GPU-hr vs A100-80GB median $0.88 (modified z=3.6) |
-| price_outlier | warning | 2026-10-20 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-10-20 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.88 (modified z=5.8) |
+| price_outlier | warning | 2026-10-20 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-10-20 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-20 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-20 | azure | germanynorth | Standard_ND96amsr_A100_v4 | spot | $1.78/GPU-hr vs A100-80GB median $0.88 (modified z=4.6) |
@@ -2787,8 +2823,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-10-21 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-21 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-22 | azure | australiaeast | Standard_ND96amsr_A100_v4 | spot | $1.53/GPU-hr vs A100-80GB median $0.88 (modified z=3.6) |
-| price_outlier | warning | 2026-10-22 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.88 (modified z=5.8) |
 | price_outlier | warning | 2026-10-22 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-10-22 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.88 (modified z=5.8) |
 | price_outlier | warning | 2026-10-22 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-22 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-22 | azure | germanynorth | Standard_ND96amsr_A100_v4 | spot | $1.78/GPU-hr vs A100-80GB median $0.88 (modified z=4.6) |
@@ -2809,8 +2845,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-10-22 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-22 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-23 | azure | australiaeast | Standard_ND96amsr_A100_v4 | spot | $1.53/GPU-hr vs A100-80GB median $0.88 (modified z=3.6) |
-| price_outlier | warning | 2026-10-23 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-10-23 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.88 (modified z=5.8) |
+| price_outlier | warning | 2026-10-23 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-10-23 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-23 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-23 | azure | germanynorth | Standard_ND96amsr_A100_v4 | spot | $1.78/GPU-hr vs A100-80GB median $0.88 (modified z=4.6) |
@@ -2875,8 +2911,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-10-25 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-25 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-26 | azure | australiaeast | Standard_ND96amsr_A100_v4 | spot | $1.53/GPU-hr vs A100-80GB median $0.88 (modified z=3.6) |
-| price_outlier | warning | 2026-10-26 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.88 (modified z=5.8) |
 | price_outlier | warning | 2026-10-26 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-10-26 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.88 (modified z=5.8) |
 | price_outlier | warning | 2026-10-26 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-26 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-26 | azure | germanynorth | Standard_ND96amsr_A100_v4 | spot | $1.78/GPU-hr vs A100-80GB median $0.88 (modified z=4.6) |
@@ -2897,8 +2933,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-10-26 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-26 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-27 | azure | australiaeast | Standard_ND96amsr_A100_v4 | spot | $1.53/GPU-hr vs A100-80GB median $0.88 (modified z=3.6) |
-| price_outlier | warning | 2026-10-27 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-10-27 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.88 (modified z=5.8) |
+| price_outlier | warning | 2026-10-27 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-10-27 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-27 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-27 | azure | germanynorth | Standard_ND96amsr_A100_v4 | spot | $1.78/GPU-hr vs A100-80GB median $0.88 (modified z=4.6) |
@@ -2985,8 +3021,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-10-30 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-30 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.95/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=4.4) |
 | price_outlier | warning | 2026-10-31 | azure | australiaeast | Standard_ND96amsr_A100_v4 | spot | $1.53/GPU-hr vs A100-80GB median $0.88 (modified z=3.6) |
-| price_outlier | warning | 2026-10-31 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-10-31 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.88 (modified z=5.8) |
+| price_outlier | warning | 2026-10-31 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-10-31 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-31 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.96/GPU-hr vs H100 NVL-94GB median $1.79 (modified z=5.7) |
 | price_outlier | warning | 2026-10-31 | azure | germanynorth | Standard_ND96amsr_A100_v4 | spot | $1.78/GPU-hr vs A100-80GB median $0.88 (modified z=4.6) |
@@ -3022,16 +3058,16 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-11-02 | azure | westus | Standard_NC80adis_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
 | price_outlier | warning | 2026-11-02 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
 | price_outlier | warning | 2026-11-02 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
-| price_outlier | warning | 2026-11-03 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-11-03 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-11-03 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-11-03 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-03 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-03 | azure | westus | Standard_NC40ads_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
 | price_outlier | warning | 2026-11-03 | azure | westus | Standard_NC80adis_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
 | price_outlier | warning | 2026-11-03 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
 | price_outlier | warning | 2026-11-03 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
-| price_outlier | warning | 2026-11-04 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-11-04 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-11-04 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-11-04 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-04 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-04 | azure | westus | Standard_NC40ads_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
@@ -3078,16 +3114,16 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-11-09 | azure | westus | Standard_NC80adis_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
 | price_outlier | warning | 2026-11-09 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
 | price_outlier | warning | 2026-11-09 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
-| price_outlier | warning | 2026-11-10 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-11-10 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-11-10 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-11-10 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-10 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-10 | azure | westus | Standard_NC40ads_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
 | price_outlier | warning | 2026-11-10 | azure | westus | Standard_NC80adis_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
 | price_outlier | warning | 2026-11-10 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
 | price_outlier | warning | 2026-11-10 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
-| price_outlier | warning | 2026-11-11 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-11-11 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-11-11 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-11-11 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-11 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-11 | azure | westus | Standard_NC40ads_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
@@ -3102,8 +3138,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-11-12 | azure | westus | Standard_NC80adis_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
 | price_outlier | warning | 2026-11-12 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
 | price_outlier | warning | 2026-11-12 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
-| price_outlier | warning | 2026-11-13 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-11-13 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-11-13 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-11-13 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-13 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-13 | azure | westus | Standard_NC40ads_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
@@ -3126,8 +3162,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-11-15 | azure | westus | Standard_NC80adis_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
 | price_outlier | warning | 2026-11-15 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
 | price_outlier | warning | 2026-11-15 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
-| price_outlier | warning | 2026-11-16 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-11-16 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-11-16 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-11-16 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-16 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-16 | azure | westus | Standard_NC40ads_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
@@ -3150,8 +3186,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-11-18 | azure | westus | Standard_NC80adis_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
 | price_outlier | warning | 2026-11-18 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
 | price_outlier | warning | 2026-11-18 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
-| price_outlier | warning | 2026-11-19 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-11-19 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
+| price_outlier | warning | 2026-11-19 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-11-19 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-19 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-19 | azure | westus | Standard_NC40ads_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
@@ -3206,8 +3242,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-11-26 | azure | westus | Standard_NC80adis_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
 | price_outlier | warning | 2026-11-26 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
 | price_outlier | warning | 2026-11-26 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
-| price_outlier | warning | 2026-11-27 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-11-27 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
+| price_outlier | warning | 2026-11-27 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-11-27 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-27 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-27 | azure | westus | Standard_NC40ads_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
@@ -3222,8 +3258,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-11-28 | azure | westus | Standard_NC80adis_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
 | price_outlier | warning | 2026-11-28 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
 | price_outlier | warning | 2026-11-28 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
-| price_outlier | warning | 2026-11-29 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-11-29 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
+| price_outlier | warning | 2026-11-29 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-11-29 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-29 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.9) |
 | price_outlier | warning | 2026-11-29 | azure | westus | Standard_NC40ads_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=4.7) |
@@ -3231,16 +3267,16 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-11-29 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
 | price_outlier | warning | 2026-11-29 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $4.35/GPU-hr vs H100 NVL-94GB median $1.84 (modified z=3.8) |
 | price_outlier | warning | 2026-12-01 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
-| price_outlier | warning | 2026-12-01 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.91/GPU-hr vs H100 NVL-94GB median $1.88 (modified z=3.8) |
 | price_outlier | warning | 2026-12-01 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.88 (modified z=4.2) |
-| price_outlier | warning | 2026-12-01 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.92/GPU-hr vs H100 NVL-94GB median $1.88 (modified z=3.8) |
+| price_outlier | warning | 2026-12-01 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.91/GPU-hr vs H100 NVL-94GB median $1.88 (modified z=3.8) |
 | price_outlier | warning | 2026-12-01 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $5.46/GPU-hr vs H100 NVL-94GB median $1.88 (modified z=4.2) |
-| price_outlier | warning | 2026-12-01 | azure | eastus3 | Standard_NC40ads_H100_v5 | on_demand | $0.01/GPU-hr vs H100 NVL-94GB median $8.73 (modified z=-45.7) |
+| price_outlier | warning | 2026-12-01 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.92/GPU-hr vs H100 NVL-94GB median $1.88 (modified z=3.8) |
 | price_outlier | warning | 2026-12-01 | azure | eastus3 | Standard_NC40ads_H100_v5 | spot | $0.0/GPU-hr vs H100 NVL-94GB median $1.88 (modified z=-27.2) |
+| price_outlier | warning | 2026-12-01 | azure | eastus3 | Standard_NC40ads_H100_v5 | on_demand | $0.01/GPU-hr vs H100 NVL-94GB median $8.73 (modified z=-45.7) |
 | price_outlier | warning | 2026-12-01 | azure | eastus3 | Standard_NC80adis_H100_v5 | on_demand | $0.0/GPU-hr vs H100 NVL-94GB median $8.73 (modified z=-50.4) |
 | price_outlier | warning | 2026-12-01 | azure | eastus3 | Standard_NC80adis_H100_v5 | spot | $0.0/GPU-hr vs H100 NVL-94GB median $1.88 (modified z=-29.9) |
-| price_outlier | warning | 2026-12-01 | azure | westus | Standard_NC40ads_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.88 (modified z=4.1) |
 | price_outlier | warning | 2026-12-01 | azure | westus | Standard_NC40ads_H100_v5 | spot | $5.77/GPU-hr vs H100 NVL-94GB median $1.88 (modified z=4.5) |
+| price_outlier | warning | 2026-12-01 | azure | westus | Standard_NC40ads_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.88 (modified z=4.1) |
 | price_outlier | warning | 2026-12-01 | azure | westus | Standard_NC80adis_H100_v5 | spot | $5.77/GPU-hr vs H100 NVL-94GB median $1.88 (modified z=4.5) |
 | price_outlier | warning | 2026-12-01 | azure | westus | Standard_NC80adis_H100_v5 | spot | $5.25/GPU-hr vs H100 NVL-94GB median $1.88 (modified z=4.1) |
 | price_outlier | warning | 2026-12-02 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
@@ -3259,8 +3295,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-12-02 | azure | westus2 | Standard_NC80adis_H100_v5 | spot | $3.27/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.4) |
 | price_outlier | warning | 2026-12-02 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
 | price_outlier | warning | 2026-12-02 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
-| price_outlier | warning | 2026-12-03 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-12-03 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
+| price_outlier | warning | 2026-12-03 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-12-03 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.91/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-03 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-03 | azure | eastus2 | Standard_NC40ads_H100_v5 | spot | $3.89/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.6) |
@@ -3275,8 +3311,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-12-03 | azure | westus2 | Standard_NC80adis_H100_v5 | spot | $3.27/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.4) |
 | price_outlier | warning | 2026-12-03 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
 | price_outlier | warning | 2026-12-03 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
-| price_outlier | warning | 2026-12-04 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-12-04 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-12-04 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-12-04 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.91/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-04 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-04 | azure | eastus2 | Standard_NC40ads_H100_v5 | spot | $3.89/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.6) |
@@ -3291,8 +3327,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-12-04 | azure | westus2 | Standard_NC80adis_H100_v5 | spot | $3.27/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.4) |
 | price_outlier | warning | 2026-12-04 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
 | price_outlier | warning | 2026-12-04 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
-| price_outlier | warning | 2026-12-05 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-12-05 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-12-05 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-12-05 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.91/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-05 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-05 | azure | eastus2 | Standard_NC40ads_H100_v5 | spot | $3.89/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.6) |
@@ -3307,8 +3343,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-12-05 | azure | westus2 | Standard_NC80adis_H100_v5 | spot | $3.27/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.4) |
 | price_outlier | warning | 2026-12-05 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
 | price_outlier | warning | 2026-12-05 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
-| price_outlier | warning | 2026-12-06 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-12-06 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-12-06 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-12-06 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.91/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-06 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-06 | azure | eastus2 | Standard_NC40ads_H100_v5 | spot | $3.89/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.6) |
@@ -3403,8 +3439,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-12-12 | azure | westus2 | Standard_NC80adis_H100_v5 | spot | $3.27/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.4) |
 | price_outlier | warning | 2026-12-12 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
 | price_outlier | warning | 2026-12-12 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
-| price_outlier | warning | 2026-12-13 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-12-13 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-12-13 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-12-13 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.91/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-13 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-13 | azure | eastus2 | Standard_NC40ads_H100_v5 | spot | $3.89/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.6) |
@@ -3435,8 +3471,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-12-14 | azure | westus2 | Standard_NC80adis_H100_v5 | spot | $3.27/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.4) |
 | price_outlier | warning | 2026-12-14 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
 | price_outlier | warning | 2026-12-14 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
-| price_outlier | warning | 2026-12-15 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-12-15 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
+| price_outlier | warning | 2026-12-15 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
 | price_outlier | warning | 2026-12-15 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.91/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-15 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-15 | azure | eastus2 | Standard_NC40ads_H100_v5 | spot | $3.89/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.6) |
@@ -3451,8 +3487,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-12-15 | azure | westus2 | Standard_NC80adis_H100_v5 | spot | $3.27/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.4) |
 | price_outlier | warning | 2026-12-15 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
 | price_outlier | warning | 2026-12-15 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
-| price_outlier | warning | 2026-12-16 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-12-16 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-12-16 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-12-16 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.91/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-16 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-16 | azure | eastus2 | Standard_NC40ads_H100_v5 | spot | $3.89/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.6) |
@@ -3467,8 +3503,8 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-12-16 | azure | westus2 | Standard_NC80adis_H100_v5 | spot | $3.27/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.4) |
 | price_outlier | warning | 2026-12-16 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
 | price_outlier | warning | 2026-12-16 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
-| price_outlier | warning | 2026-12-17 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-12-17 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-12-17 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
 | price_outlier | warning | 2026-12-17 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.91/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-17 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
 | price_outlier | warning | 2026-12-17 | azure | eastus2 | Standard_NC40ads_H100_v5 | spot | $3.89/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.6) |
@@ -3499,6 +3535,22 @@ Latest snapshot: **2026-12-18** · 67 snapshot(s) since 2026-10-10 · 452 quotes
 | price_outlier | warning | 2026-12-18 | azure | westus2 | Standard_NC80adis_H100_v5 | spot | $3.27/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.4) |
 | price_outlier | warning | 2026-12-18 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
 | price_outlier | warning | 2026-12-18 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
+| price_outlier | warning | 2026-12-19 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | on_demand | $8.19/GPU-hr vs A100-80GB median $4.78 (modified z=3.6) |
+| price_outlier | warning | 2026-12-19 | azure | brazilsouth | Standard_ND96amsr_A100_v4 | spot | $2.11/GPU-hr vs A100-80GB median $0.97 (modified z=3.7) |
+| price_outlier | warning | 2026-12-19 | azure | centralindia | Standard_NC40ads_H100_v5 | spot | $4.91/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
+| price_outlier | warning | 2026-12-19 | azure | centralindia | Standard_NC80adis_H100_v5 | spot | $4.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=7.2) |
+| price_outlier | warning | 2026-12-19 | azure | eastus2 | Standard_NC40ads_H100_v5 | spot | $3.89/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.6) |
+| price_outlier | warning | 2026-12-19 | azure | eastus2 | Standard_NC80adis_H100_v5 | spot | $3.89/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.6) |
+| price_outlier | warning | 2026-12-19 | azure | japaneast | Standard_NC40ads_H100_v5 | spot | $3.25/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.4) |
+| price_outlier | warning | 2026-12-19 | azure | japaneast | Standard_NC80adis_H100_v5 | spot | $3.25/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.4) |
+| price_outlier | warning | 2026-12-19 | azure | westeurope | Standard_NC40ads_H100_v5 | spot | $3.31/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.5) |
+| price_outlier | warning | 2026-12-19 | azure | westeurope | Standard_NC80adis_H100_v5 | spot | $3.31/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.5) |
+| price_outlier | warning | 2026-12-19 | azure | westus | Standard_NC40ads_H100_v5 | spot | $5.77/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=8.3) |
+| price_outlier | warning | 2026-12-19 | azure | westus | Standard_NC80adis_H100_v5 | spot | $5.77/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=8.3) |
+| price_outlier | warning | 2026-12-19 | azure | westus2 | Standard_NC40ads_H100_v5 | spot | $3.27/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.4) |
+| price_outlier | warning | 2026-12-19 | azure | westus2 | Standard_NC80adis_H100_v5 | spot | $3.27/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=4.4) |
+| price_outlier | warning | 2026-12-19 | azure | westus3 | Standard_NC40ads_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
+| price_outlier | warning | 2026-12-19 | azure | westus3 | Standard_NC80adis_H100_v5 | spot | $3.92/GPU-hr vs H100 NVL-94GB median $1.69 (modified z=5.7) |
 
 </details>
 
